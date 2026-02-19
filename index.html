@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Egunkari - Kari Authentic</title>
+    <!-- Menggunakan Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome untuk Ikon -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        /* Kustomisasi Warna */
+        :root {
+            --primary-color: #d35400; /* Warna Oranye Merah (Kari) */
+            --dark-color: #2c3e50;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        /* Hero Section */
+        .hero-section {
+            background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('https://images.unsplash.com/photo-1596797038530-2c107229654b?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80');
+            background-size: cover;
+            background-position: center;
+            color: white;
+            padding: 150px 0;
+            text-align: center;
+        }
+
+        /* Bagian Menu */
+        .menu-section {
+            padding: 60px 0;
+            background-color: #f8f9fa;
+        }
+
+        .card-menu {
+            border: none;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+            transition: transform 0.3s;
+            margin-bottom: 20px;
+        }
+
+        .card-menu:hover {
+            transform: translateY(-5px);
+        }
+
+        .card-img-top {
+            height: 200px;
+            object-fit: cover;
+        }
+
+        .price-tag {
+            color: var(--primary-color);
+            font-weight: bold;
+            font-size: 1.2rem;
+        }
+
+        .btn-order {
+            background-color: var(--primary-color);
+            color: white;
+            width: 100%;
+        }
+
+        .btn-order:hover {
+            background-color: #a04000;
+            color: white;
+        }
+
+        /* Footer */
+        footer {
+            background-color: var(--dark-color);
+            color: white;
+            padding: 20px 0;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="#"><i class="fas fa-utensils me-2"></i>Egunkari</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link active" href="#home">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#menu">Menu</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#tentang">Tentang</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#kontak">Kontak</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header id="home" class="hero-section">
+        <div class="container">
+            <h1 class="display-3 fw-bold">Kari Lezat & Autentik</h>
+            <p class="lead">Nikmati sensasi kari tradisional dengan rempah pilihan.</p>
+            <a href="#menu" class="btn btn-warning btn-lg mt-3">Pesan Sekarang</a>
+        </div>
+    </header>
+
+    <!-- Menu Section -->
+    <section id="menu" class="menu-section">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="fw-bold">Menu Favorit Kami</h2>
+                <p>Pilihan kari terbaik untuk Anda santap</p>
+            </div>
+
+            <div class="row">
+                <!-- Produk 1 -->
+                <div class="col-md-4">
+                    <div class="card card-menu">
+                        <img src="https://placehold.co/600x400/orange/white?text=Kari+Ayam" class="card-img-top" alt="Kari Ayam">
+                        <div class="card-body">
+                            <h5 class="card-title">Kari Ayam Special</h5>
+                            <p class="card-text text-muted">Daging ayam empuk dengan kuah kari kaya rempah.</p>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <span class="price-tag">Rp 25.000</span>
+                                <button class="btn btn-sm btn-order">Pesan <i class="fas fa-shopping-cart"></i></button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Produk 2 -->
+                <div class="col-md-4">
+                    <div class="card card-menu">
+                        <img src="https://placehold.co/600x400/red/white?text=Kari+Daging" class="card-img-top" alt="Kari Daging">
+                        <div class="card-body">
+                            <h5 class="card-title">Kari Daging Sapi</h5>
+                            <p class="card-text text-muted">Daging sapi pilihan dimasak dengan santan kental.</p>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <span class="price-tag">Rp 35.000</span>
+                                <button class="btn btn-sm btn-order">Pesan <i class="fas fa-shopping-cart"></i></button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Produk 3 -->
+                <div class="col-md-4">
+                    <div class="card card-menu">
+                        <img src="https://placehold.co/600x400/brown/white?text=Kari+Kambing" class="card-img-top" alt="Kari Kambing">
+                        <div class="card-body">
+                            <h5 class="card-title">Kari Kambing</h5>
+                            <p class="card-text text-muted">Kaya rempah, tidak berbau dan sangat lembut.</p>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <span class="price-tag">Rp 40.000</span>
+                                <button class="btn btn-sm btn-order">Pesan <i class="fas fa-shopping-cart"></i></button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tentang Kami -->
+    <section id="tentang" class="py-5">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-md-6">
+                    <img src="https://placehold.co/600x400/grey/white?text=Tentang+Kami" class="img-fluid rounded" alt="Tentang Kami">
+                </div>
+                <div class="col-md-6 mt-3 mt-md-0">
+                    <h2 class="fw-bold">Tentang Egunkari</h2>
+                    <p>Egunkari adalah rumah makan yang专门 (spesialis) dalam pembuatan kari. Kami menggunakan resep turun temurun dan bahan-bahan segar untuk memastikan kualitas rasa yang terbaik bagi pelanggan kami.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Kontak & Footer -->
+    <footer id="kontak">
+        <div class="container">
+            <div class="row">
+                <div class="col-12">
+                    <h5>Hubungi Kami</h5>
+                    <p>Jl. Contoh Alamat No. 123, Jakarta Selatan</p>
+                    <p>WA: 0812-3456-7890</p>
+                    <div class="social-icons mt-3">
+                        <a href="#" class="text-white me-2"><i class="fab fa-instagram fa-lg"></i></a>
+                        <a href="#" class="text-white me-2"><i class="fab fa-facebook fa-lg"></i></a>
+                        <a href="#" class="text-white"><i class="fab fa-whatsapp fa-lg"></i></a>
+                    </div>
+                </div>
+            </div>
+            <hr>
+            <p class="mb-0">&copy; 2023 Egunkari. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
